@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Downbeat · Metronome</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<span class="mark" aria-hidden="true">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+<h1>Downbeat</h1>
+</div>
+<span class="small">Metronome</span>
+</header>
+<section class="panel">
+<div class="stage">
+<div class="row">
+<h2>Tempo</h2>
+<span class="small" id="status" role="status">Stopped</span>
+</div>
+<div class="tempo">
+<button class="step" id="minus" aria-label="Decrease tempo">−</button>
+<div class="readout">
+<input id="number" type="number" min="30" max="300" step="1" value="120" inputmode="numeric" aria-label="Tempo in beats per minute">
+<span class="unit small">BPM</span>
+</div>
+<button class="step" id="plus" aria-label="Increase tempo">+</button>
+</div>
+<input type="range" id="tempo" min="30" max="300" value="120" aria-label="Tempo">
+</div>
+<div class="transport">
+<button id="play">▶　Start</button>
+<button id="tap">Tap tempo</button>
+</div>
+</section>
+<section class="panel">
+<div class="group">
+<div class="row">
+<h2>
+<label for="meter">Beats per bar</label>
+</h2>
+<select id="meter">
+</select>
+</div>
+<div class="beats" id="beats">
+</div>
+<span class="small">Tap a beat to toggle its accent.</span>
+</div>
+<div class="group">
+<div class="settings">
+<label class="field">Subdivision<select id="sub">
+<option value="1">Quarter notes</option>
+<option value="2">Eighth notes</option>
+<option value="3">Triplets</option>
+<option value="4">Sixteenths</option>
+</select>
+</label>
+<label class="field">Click sound<select id="tone">
+<option>Woodblock</option>
+<option>Digital</option>
+<option>Soft tick</option>
+</select>
+</label>
+</div>
+<label class="row volume">Volume <input id="volume" type="range" min="0" max="100" value="65">
+<output id="level">65%</output>
+</label>
+</div>
+</section>
+<p id="msg" role="alert">
+</p>
+<footer class="small">Space to start / stop　·　T to tap</footer>
+</main>
+<script src="metronome.js">
+</script>
+</body>
+</html>
