@@ -1,0 +1,185 @@
+*{
+  box-sizing:border-box}
+  html{
+    background:#121416;
+    color:#f5f1e7;
+    font:16px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+    body{
+      margin:0}
+      main{
+        max-width:680px;
+        margin:auto;
+        padding:clamp(20px,6vw,48px) 20px 32px}
+        header,.row,.transport,.tempo,.brand{
+          display:flex;
+          align-items:center}
+          header,.row{
+            justify-content:space-between;
+            gap:12px}
+            .brand{
+              gap:10px}
+              h1{
+                font-size:24px;
+                letter-spacing:-1.3px;
+                margin:0}
+                .mark{
+                  display:flex;
+                  gap:3px;
+                  align-items:center;
+                  height:24px}
+                  .mark i{
+                    background:#fc985c;
+                    width:4px;
+                    height:12px;
+                    transform:skew(-12deg)}
+                    .mark i:nth-child(2){
+                      height:24px}
+                      .mark i:nth-child(3){
+                        height:18px}
+                        .mono,output,.small{
+                          font-family:ui-monospace,Menlo,monospace}
+                          .small{
+                            font-size:.8rem;
+                            color:#b5b6b4}
+                            .panel{
+                              border:1px solid #424545;
+                              border-radius:16px;
+                              background:#202325;
+                              margin-top:22px;
+                              overflow:hidden}
+                              .stage{
+                                padding:clamp(20px,5vw,36px);
+                                background:radial-gradient(ellipse at 50% 65%,#303434,#232628 70%)}
+                                h2{
+                                  font-size:1rem;
+                                  font-weight:620;
+                                  margin:0}
+                                  .tempo{
+                                    justify-content:center;
+                                    gap:clamp(12px,4vw,36px);
+                                    margin:18px 0 12px}
+                                    .readout{
+                                      text-align:center}
+                                      #number{
+                                        width:3.1ch;
+                                        background:transparent;
+                                        border:0;
+                                        padding:0;
+                                        color:#fff7e8;
+                                        text-align:center;
+                                        letter-spacing:-.075em;
+                                        text-indent:-.075em;
+                                        font:650 clamp(66px,16vw,108px)/1 -apple-system,BlinkMacSystemFont,sans-serif;
+                                        font-variant-numeric:tabular-nums;
+                                        appearance:textfield}
+                                        #number::-webkit-inner-spin-button{
+                                          display:none}
+                                          .unit{
+                                            display:block;
+                                            letter-spacing:.15em;
+                                            margin-top:3px}
+                                            button,select{
+                                              font:inherit;
+                                              color:inherit;
+                                              border:1px solid #535859;
+                                              background:#303435;
+                                              border-radius:9px;
+                                              min-height:44px;
+                                              cursor:pointer;
+                                              touch-action:manipulation}
+                                              .step{
+                                                width:44px;
+                                                font-size:24px;
+                                                border-radius:50%}
+                                                input[type=range]{
+                                                  width:100%;
+                                                  accent-color:#ff9b64;
+                                                  height:30px;
+                                                  margin:0;
+                                                  cursor:pointer}
+                                                  .transport{
+                                                    gap:10px;
+                                                    padding:16px;
+                                                    background:#1c1e20}
+                                                    .transport button{
+                                                      font-weight:650;
+                                                      padding:0 14px;
+                                                      min-height:50px}
+                                                      #play{
+                                                        flex:1;
+                                                        background:#ffa46e;
+                                                        color:#211912;
+                                                        border-color:#ffa46e}
+                                                        #tap{
+                                                          flex:.65}
+                                                          .group{
+                                                            padding:20px}
+                                                            .group+.group{
+                                                              border-top:1px solid #424545}
+                                                              .beats{
+                                                                display:grid;
+                                                                gap:7px;
+                                                                margin:16px 0 9px;
+                                                                grid-template-columns:repeat(auto-fit,minmax(45px,1fr))}
+                                                                .beat{
+                                                                  position:relative;
+                                                                  font-family:ui-monospace,monospace;
+                                                                  padding:0}
+                                                                  .beat[aria-pressed=true]{
+                                                                    background:#432f25;
+                                                                    border-color:#be7952;
+                                                                    color:#ffb78c}
+                                                                    .beat[aria-pressed=true]:before{
+                                                                      content:"";
+                                                                      position:absolute;
+                                                                      left:7px;
+                                                                      top:7px;
+                                                                      width:5px;
+                                                                      height:5px;
+                                                                      border-radius:50%;
+                                                                      background:#ffa46e}
+                                                                      .beat.current{
+                                                                        outline:2px solid #f8f3e8;
+                                                                        outline-offset:-3px}
+                                                                        select{
+                                                                          padding:0 12px}
+                                                                          .settings{
+                                                                            display:grid;
+                                                                            grid-template-columns:1fr 1fr;
+                                                                            gap:14px}
+                                                                            .field{
+                                                                              display:grid;
+                                                                              gap:8px}
+                                                                              .field select{
+                                                                                min-width:0;
+                                                                                width:100%}
+                                                                                .volume{
+                                                                                  margin-top:17px}
+                                                                                  .volume input{
+                                                                                    max-width:60%}
+                                                                                    button:active{
+                                                                                      transform:translateY(1px)}
+                                                                                      :focus-visible{
+                                                                                        outline:3px solid #aee6eb;
+                                                                                        outline-offset:2px}
+                                                                                        footer{
+                                                                                          margin-top:15px;
+                                                                                          text-align:center}
+                                                                                          #msg:empty{
+                                                                                            display:none}
+                                                                                            @media(pointer:coarse){
+                                                                                              footer{
+                                                                                                display:none}
+                                                                                              }
+                                                                                              @media(max-width:420px){
+                                                                                                main{
+                                                                                                  padding:18px 14px}
+                                                                                                  .panel{
+                                                                                                    margin-top:15px}
+                                                                                                    .group{
+                                                                                                      padding:16px}
+                                                                                                      .settings{
+                                                                                                        gap:9px}
+                                                                                                        .beats{
+                                                                                                          grid-template-columns:repeat(auto-fit,minmax(43px,1fr))}
+                                                                                                        }
